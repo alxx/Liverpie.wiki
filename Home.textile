@@ -1,3 +1,5 @@
 Welcome to the Liverpie wiki!
 
-Find Liverpie at "www.liverpie.com":http://www.liverpie.com
+This is Liverpie 0.6.
+
+* 
