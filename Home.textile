@@ -2,4 +2,4 @@ Welcome to the Liverpie wiki!
 
 This is Liverpie 0.6.
 
-* 
+* "FreeSwitch Configuration":https://github.com/alxx/Liverpie/wiki/FreeSwitch-Configuration
